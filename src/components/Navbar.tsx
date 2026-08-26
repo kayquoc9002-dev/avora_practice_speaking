@@ -1,7 +1,6 @@
 import React from 'react';
 import { Zap } from 'lucide-react';
 import { ScreenType, UserProfile } from '../types';
-
 interface NavbarProps {
   currentScreen: ScreenType;
   onNavigate: (screen: ScreenType) => void;
@@ -43,7 +42,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           className="flex items-center gap-2.5 group cursor-pointer focus:outline-none"
         >
           <img
-            src="/logo.jpg"
+            src="./public/logo.jpg"
             alt="AVORA"
             className="w-10 h-10 rounded-full object-cover shadow-md shadow-[#4d1bdb]/10 group-hover:scale-105 transition-transform"
           />
@@ -63,11 +62,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                 key={link.id}
                 id={`nav-link-${link.id}`}
                 onClick={() => onNavigate(link.id)}
-                className={`relative py-5 text-sm font-medium transition-colors cursor-pointer focus:outline-none ${
-                  isActive
-                    ? 'text-[#4d1bdb] font-semibold'
-                    : 'text-[#555c86] hover:text-[#050b33]'
-                }`}
+                className={`relative py-5 text-sm font-medium transition-colors cursor-pointer focus:outline-none ${isActive
+                  ? 'text-[#4d1bdb] font-semibold'
+                  : 'text-[#555c86] hover:text-[#050b33]'
+                  }`}
               >
                 {link.label}
                 {isActive && (
