@@ -1,0 +1,6 @@
+{
+  "name": "AVORA - Nền tảng luyện tập thuyết trình AI",
+  "description": "Nền tảng luyện tập kỹ năng MC, thuyết trình và giao tiếp cùng AI với mô phỏng tương tác thực tế và phản hồi chi tiết.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
