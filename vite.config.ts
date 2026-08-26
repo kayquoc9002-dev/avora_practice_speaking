@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/avora_practice_speaking/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
