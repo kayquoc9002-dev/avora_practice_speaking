@@ -42,7 +42,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           className="flex items-center gap-2.5 group cursor-pointer focus:outline-none"
         >
           <img
-            src="./public/logo.jpg"
+            src="./logo.jpg"
             alt="AVORA"
             className="w-10 h-10 rounded-full object-cover shadow-md shadow-[#4d1bdb]/10 group-hover:scale-105 transition-transform"
           />
